@@ -16,7 +16,15 @@
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT 许可证">
 </p>
 
-<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
+<p align="center">
+  <strong>简体中文</strong>
+  &nbsp;·&nbsp;
+  <a href="./README.en.md">English</a>
+  &nbsp;·&nbsp;
+  <a href="./README.ja.md">日本語</a>
+  &nbsp;·&nbsp;
+  <a href="./README.fr.md">Français</a>
+</p>
 
 ## 简介
 
